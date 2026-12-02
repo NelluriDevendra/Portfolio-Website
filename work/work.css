@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e5e6eb;
+    color: #191923;
+}
+
+/* Main container */
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: auto;
+    padding: 40px;
+}
+
+/* Header */
+
+.main-header {
+    margin-bottom: 50px;
+}
+
+.main-header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.main-header h1 span {
+    color: #3047d9;
+    margin-right: 8px;
+}
+
+.main-header p {
+    font-size: 14px;
+    color: #777781;
+}
+
+/* Section heading */
+
+.section-heading {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.section-heading p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #777781;
+}
+
+/* Projects */
+
+.projects {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px 25px;
+}
+
+.project {
+    min-width: 0;
+}
+
+.project img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.project h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.project p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #777781;
+}
+
+/* Offset second and fourth projects */
+
+.project:nth-child(2),
+.project:nth-child(4) {
+    margin-top: 50px;
+}
+
+/* Tablet responsive */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        padding: 25px;
+    }
+
+    .main-header {
+        margin-bottom: 35px;
+    }
+
+    .section-heading {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+    }
+
+    .project:nth-child(2),
+    .project:nth-child(4) {
+        margin-top: 30px;
+    }
+
+    .project h3 {
+        font-size: 15px;
+    }
+
+}
+
+/* Mobile responsive */
+
+@media screen and (max-width: 480px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    .main-header h1 {
+        font-size: 22px;
+    }
+
+    .main-header p {
+        font-size: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .section-heading p {
+        font-size: 12px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .project:nth-child(2),
+    .project:nth-child(4) {
+        margin-top: 0;
+    }
+
+    .project h3 {
+        font-size: 16px;
+    }
+
+    .project p {
+        font-size: 12px;
+    }
+
+}

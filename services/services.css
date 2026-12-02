@@ -1,0 +1,410 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap');
+
+
+/* STYLE GUIDE COLOURS */
+
+:root {
+    --paper: #F4F4F0;
+    --white: #FFFFFF;
+    --ink: #1C1E2B;
+    --cobalt: #2F45D8;
+    --marigold: #F2B230;
+    --blush: #F2B8AA;
+    --muted: #555869;
+}
+
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    background-color: var(--paper);
+    color: var(--ink);
+}
+
+
+/* MAIN SECTION */
+
+.services {
+    width: 100%;
+    padding: 35px;
+}
+
+
+/* HEADING */
+
+.section-heading h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--ink);
+}
+
+.section-heading h1 span {
+    color: var(--cobalt);
+    margin-right: 8px;
+}
+
+.image-info {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+
+/* MAIN CONTAINER */
+
+.services-container {
+    max-width: 1200px;
+    margin: auto;
+    background-color: var(--paper);
+    padding: 70px 40px;
+}
+
+
+/* INTRO SECTION */
+
+.services-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #DADAD5;
+}
+
+.services-intro h2 {
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--ink);
+}
+
+.services-intro p {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+
+/* SERVICE LIST */
+
+.service-item {
+    display: grid;
+    grid-template-columns: 180px 1fr 180px;
+    gap: 20px;
+    padding: 28px 0;
+    border-bottom: 1px solid #DADAD5;
+}
+
+
+/* ICON AND TITLE */
+
+.service-title {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.service-title h3 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--ink);
+}
+
+
+/* COMMON ICON */
+
+.icon {
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+
+/* WEBSITE ICON */
+
+.website-icon {
+    background-color: var(--cobalt);
+    height: 17px;
+    margin-top: 2px;
+}
+
+.website-icon span {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    background-color: var(--marigold);
+    border-radius: 50%;
+    top: 4px;
+    left: 9px;
+}
+
+
+/* CHART ICON */
+
+.chart-icon {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    padding: 2px;
+}
+
+.chart-icon span {
+    width: 6px;
+    background-color: var(--cobalt);
+}
+
+.chart-icon span:nth-child(1) {
+    height: 12px;
+    background-color: var(--marigold);
+}
+
+.chart-icon span:nth-child(2) {
+    height: 24px;
+}
+
+.chart-icon span:nth-child(3) {
+    height: 17px;
+    background-color: var(--blush);
+}
+
+
+/* DESIGN ICON */
+
+.design-icon {
+    display: grid;
+    grid-template-columns: 12px 12px;
+    grid-template-rows: 12px 12px;
+    gap: 2px;
+}
+
+.design-icon span:nth-child(1) {
+    background-color: var(--cobalt);
+    border-radius: 4px;
+}
+
+.design-icon span:nth-child(2) {
+    background-color: var(--marigold);
+    border-radius: 50%;
+}
+
+.design-icon span:nth-child(3) {
+    background-color: var(--blush);
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.design-icon span:nth-child(4) {
+    background-color: var(--ink);
+    border-radius: 50%;
+}
+
+
+/* DESCRIPTION */
+
+.description {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+
+/* SERVICE DETAILS */
+
+.service-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.detail small {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+.detail h4 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-top: 5px;
+    color: var(--ink);
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+   ========================= */
+
+@media screen and (max-width: 900px) {
+
+    .services {
+        padding: 25px;
+    }
+
+    .services-container {
+        padding: 40px 20px;
+    }
+
+    .services-intro {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding-bottom: 25px;
+    }
+
+    .services-intro h2 {
+        font-size: 36px;
+    }
+
+    .service-item {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 25px 0;
+    }
+
+    .service-title {
+        grid-column: 1 / 2;
+        align-items: center;
+    }
+
+    .description {
+        grid-column: 2 / 3;
+    }
+
+    .service-details {
+        grid-column: 2 / 3;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+   ========================= */
+
+@media screen and (max-width: 500px) {
+
+    .services {
+        padding: 20px;
+    }
+
+    .section-heading h1 {
+        font-size: 30px;
+    }
+
+    .image-info {
+        font-size: 12px;
+    }
+
+    .services-container {
+        padding: 30px 18px;
+    }
+
+    .services-intro {
+        gap: 12px;
+        padding-bottom: 20px;
+    }
+
+    .services-intro h2 {
+        font-size: 32px;
+    }
+
+    .services-intro p {
+        font-size: 15px;
+    }
+
+    .service-item {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 25px 0;
+    }
+
+    .service-title {
+        align-items: center;
+    }
+
+    .service-title h3 {
+        font-size: 19px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .service-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .detail small {
+        font-size: 12px;
+    }
+
+    .detail h4 {
+        font-size: 13px;
+    }
+
+}
+
+@keyframes fallDown {
+
+    0% {
+        transform: translateY(-150px);
+        opacity: 0;
+    }
+
+    60% {
+        transform: translateY(15px);
+        opacity: 1;
+    }
+
+    80% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}
+
+/* Apply animation to all service icons */
+
+.service-title .icon {
+    animation: fallDown 2s ease-out both;
+}
+
+/* First icon */
+
+.service-item:nth-child(1) .icon {
+    animation-delay: 0.2s;
+}
+
+/* Second icon */
+
+.service-item:nth-child(2) .icon {
+    animation-delay: 0.5s;
+}
+
+/* Third icon */
+
+.service-item:nth-child(3) .icon {
+    animation-delay: 0.8s;
+}

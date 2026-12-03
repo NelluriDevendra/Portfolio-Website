@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Font: Bricolage Grotesque (the site font from the style guide) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <title>Portfolio-Website</title>
+    <title>Jhon Deo | Front-End Developer</title>
 </head>
-<body>
+<body id="top">
     <!-- Header Section -->
     <header>
         <div class="main-header">
@@ -14,7 +18,7 @@
             <div class="header-right-part">
                 <img class="website-logo"
                     src="https://res.cloudinary.com/ifviwi0m/image/upload/v1796117213/logo-mark.png" alt="Website Logo">
-                <h1>Kabir Shah</h1>
+                <p class="brand-name">Jhon Deo</p>
             </div>
             <!-- Navigation Section -->
             <div class="header-left-part">
@@ -24,10 +28,10 @@
                         <li><a href="#about">About</a></li>
                         <li><a href="#services">Services</a></li>
                         <li><a href="#process">Process</a></li>
-                        <li class="mobile-contact"><a href="#contact">Contact</a></li>
+                        <li class="mobile-contact"><a href="#footer">Contact</a></li>
                     </ul>
                 </nav>
-                <a href="#contact" class="header-button">Get in Touch</a>
+                <a href="#footer" class="header-button">Get in Touch</a>
             </div>
         </div>
     </header>
@@ -37,17 +41,17 @@
         <section class="main-hero-section">
             <!-- Hero Content -->
             <div class="hero-section-content">
-                <h1 class="hero-heading">I build <span class="shape img">
-                        <img src="https://res.cloudinary.com/ifviwi0m/image/upload/v1796138194/shape-circle.png"alt="circle image"></span> websites,<span class="shape img">
-                        <img src="https://res.cloudinary.com/ifviwi0m/image/upload/v1796138218/shape-triangle.png"alt="triangle image"></span>web apps and<span class="shape img">
-                        <img src="https://res.cloudinary.com/ifviwi0m/image/upload/v1796138232/shape-arch.png"alt="arch image"></span> design systems that load fast.
+                <h1 class="hero-heading">I build <span class="shape circle"><img
+                    src="https://res.cloudinary.com/ifviwi0m/image/upload/v1796138194/shape-circle.png" alt=""></span> websites, <span class="shape triangle"><img
+                    src="https://res.cloudinary.com/ifviwi0m/image/upload/v1796138218/shape-triangle.png" alt=""></span> web apps and <span class="shape arch"><img
+                    src="https://res.cloudinary.com/ifviwi0m/image/upload/v1796138232/shape-arch.png" alt=""></span> design systems that load fast.
                 </h1>
                 <!-- Hero Description -->
-                <p class="hero-description">I'm Kabir Shah, a front-end developer in Pune.I turn designs into quick, accessible interfaces for startups, studios and product teams.</p>
+                <p class="hero-description">I'm Jhon Deo, a front-end developer in Pune. I turn designs into quick, accessible interfaces for startups, studios and product teams.</p>
                 <!-- Hero Buttons -->
                 <div class="hero-buttons">
                     <a href="#work" class="hero-button primary-button">See my work</a>
-                    <a href="#contact" class="hero-button secondary-button">Get in touch</a>
+                    <a href="#footer" class="hero-button secondary-button">Get in touch</a>
                 </div>
                 <!-- Availability Information -->
                 <div class="availability">
@@ -60,4 +64,405 @@
             </div>
         </section>
         <!-- Dev section ended -->
-        
+
+        <!-- work section started -->
+        <section class="container" id="work">
+
+            <header class="work-header">
+                <!-- <h1><span>03</span> Selected Work</h1>
+                <p>Explore our latest projects and designs.</p> -->
+            </header>
+
+            <section class="work-section">
+
+                <div class="section-heading">
+                    <h2>Selected Work</h2>
+
+                    <p>
+                        Four recent projects, from a single shop
+                        page to a full product dashboard.
+                        Each one is responsive and accessible.
+                    </p>
+                </div>
+
+                <div class="projects">
+
+                    <article class="project">
+                        <img src="https://res.cloudinary.com/tfbqbgyb/image/upload/f_auto,q_auto/work-dashboard"
+                             alt="Ledgerleaf dashboard">
+
+                        <h3>Ledgerleaf Dashboard</h3>
+
+                        <p>
+                            Accounting web app for small businesses,
+                            built in React, 2025.
+                        </p>
+                    </article>
+
+                    <article class="project">
+                        <img src="https://res.cloudinary.com/tfbqbgyb/image/upload/f_auto,q_auto/work-storefront"
+                             alt="Chai and Co storefront">
+
+                        <h3>Chai &amp; Co. Storefront</h3>
+
+                        <p>
+                            Mobile-first online shop for a tea brand,
+                            2025.
+                        </p>
+                    </article>
+
+                    <article class="project">
+                        <img src="https://res.cloudinary.com/tfbqbgyb/image/upload/f_auto,q_auto/work-component-library"
+                             alt="Papercut UI">
+
+                        <h3>Papercut UI</h3>
+
+                        <p>
+                            Open-source component library with
+                            40 accessible parts, 2024.
+                        </p>
+                    </article>
+
+                    <article class="project">
+                        <img src="https://res.cloudinary.com/tfbqbgyb/image/upload/f_auto,q_auto/work-festival-site"
+                             alt="Reel Pune Festival">
+
+                        <h3>Reel Pune Festival</h3>
+
+                        <p>
+                            Event website with schedule filters
+                            and ticket links, 2023.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+        <!-- work section ended -->
+
+        <!-- about started -->
+        <section class="main-container" id="about">
+            <div class="about-card">
+
+                <!-- IMAGE -->
+
+                <div class="portrait">
+                    <img src="https://res.cloudinary.com/qsld7r3r/image/upload/f_auto,q_auto/portrait" alt="Portrait of Kabir Shah">
+                </div>
+
+
+                <!-- ABOUT CONTENT -->
+
+                <div class="content">
+
+                    <h2>About me</h2>
+
+                    <p>
+                        I started by rebuilding my college club's
+                        website in 2018 and never stopped. I spent
+                        four years on a product team at a Bengaluru
+                        fintech before going freelance in 2022.
+                    </p>
+
+                    <p>
+                        I care about the parts people feel but rarely
+                        notice: pages that load quickly, layouts that
+                        hold up on any screen, and forms that work
+                        with a keyboard or a screen reader.
+                    </p>
+
+
+                    <!-- DETAILS -->
+
+                    <div class="details">
+
+                        <div>
+                            <p class="heading">Based in</p>
+                            <p>Pune, India</p>
+                        </div>
+
+                        <div>
+                            <p class="heading">Building for the web since</p>
+                            <p>2018</p>
+                        </div>
+
+                        <div>
+                            <p class="heading">Stack</p>
+                            <p>HTML, CSS, JavaScript, React and Astro</p>
+                        </div>
+
+                        <div>
+                            <p class="heading">Tools</p>
+                            <p>VS Code, Figma, Git and Lighthouse</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- about ended -->
+
+        <!-- services started -->
+        <section class="services" id="services">
+
+            <div class="services-container">
+
+                <div class="services-intro">
+                    <h2>What I can help with</h2>
+
+                    <p>
+                        Three kinds of work, often mixed. A startup might
+                        need a landing page, a dashboard and the components
+                        that hold them together.
+                    </p>
+                </div>
+
+                <div class="service-list">
+
+                    <!-- Service 1 -->
+                    <div class="service-item">
+
+                        <div class="service-title">
+
+                            <div class="icon website-icon">
+                                <span></span>
+                            </div>
+
+                            <h3>Websites and<br> landing pages</h3>
+
+                        </div>
+
+                        <p class="description">
+                            Responsive sites built from your Figma files,
+                            with clean HTML and CSS that your team can
+                            easily take over.
+                        </p>
+
+                        <div class="service-details">
+
+                            <div class="detail">
+                                <small>You get</small>
+                                <h4>Responsive build, SEO basics, deployment</h4>
+                            </div>
+
+                            <div class="detail">
+                                <small>Usually takes</small>
+                                <h4>1 to 3 weeks</h4>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-item">
+
+                        <div class="service-title">
+
+                            <div class="icon chart-icon">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <h3>Web apps<br> and dashboards</h3>
+
+                        </div>
+
+                        <p class="description">
+                            Interactive screens in React with charts,
+                            tables and forms that stay quick as your
+                            data grows.
+                        </p>
+
+                        <div class="service-details">
+
+                            <div class="detail">
+                                <small>You get</small>
+                                <h4>Components, API hookup, tests</h4>
+                            </div>
+
+                            <div class="detail">
+                                <small>Usually takes</small>
+                                <h4>4 to 10 weeks</h4>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-item">
+
+                        <div class="service-title">
+
+                            <div class="icon design-icon">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <h3>Design systems</h3>
+
+                        </div>
+
+                        <p class="description">
+                            A shared library of buttons, forms and layouts
+                            so your team builds new pages faster and
+                            keeps them consistent.
+                        </p>
+
+                        <div class="service-details">
+
+                            <div class="detail">
+                                <small>You get</small>
+                                <h4>Component library, docs, accessibility checks</h4>
+                            </div>
+
+                            <div class="detail">
+                                <small>Usually takes</small>
+                                <h4>3 to 6 weeks</h4>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- services ended -->
+
+        <!-- Process Section -->
+        <section class="process-wrapper" id="process">
+
+            <div class="process-section">
+
+                <div class="process-header">
+
+                    <h2>How a project runs</h2>
+
+                    <p>
+                        Most projects take two to ten weeks.
+                        You get a live preview link in the first
+                        week, so you can click through the work
+                        as it grows.
+                    </p>
+
+                </div>
+
+                <div class="process-grid">
+
+                    <div class="process-item">
+                        <span class="number">1</span>
+                        <h3>Talk</h3>
+                        <p>
+                            A call about what you're building,
+                            who uses it and which devices and
+                            browsers matter most.
+                        </p>
+                        <small>Week 1</small>
+                    </div>
+
+                    <div class="process-item">
+                        <span class="number">2</span>
+                        <h3>Plan</h3>
+                        <p>
+                            I break the designs into components
+                            and agree the stack, pages and
+                            milestones with you.
+                        </p>
+                        <small>Weeks 1 to 2</small>
+                    </div>
+
+                    <div class="process-item">
+                        <span class="number">3</span>
+                        <h3>Build</h3>
+                        <p>
+                            I build in small pieces on a preview
+                            site that you can test on your own
+                            phone and laptop.
+                        </p>
+                        <small>Weeks 2 to 8</small>
+                    </div>
+
+                    <div class="process-item">
+                        <span class="number">4</span>
+                        <h3>Launch</h3>
+                        <p>
+                            I test across devices, deploy the
+                            site and walk your team through
+                            the code.
+                        </p>
+                        <small>Final week</small>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+        <!-- process ended -->
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <a href="#top" class="footer-brand">
+
+                <div class="logo-mark">
+                    <span class="logo-left"></span>
+                    <span class="logo-right"></span>
+                </div>
+
+                <h3>Kabir Shah</h3>
+
+            </a>
+
+
+            <!-- Navigation -->
+            <nav class="footer-links">
+
+                <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                <a href="#" target="_blank" rel="noopener noreferrer">CodePen</a>
+
+                <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+                <a href="#" target="_blank" rel="noopener noreferrer">Resume</a>
+
+            </nav>
+
+
+            <!-- Back to Top -->
+            <a href="#top" class="back-to-top">
+                Back to top
+            </a>
+
+        </div>
+
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+
+        <!-- Copyright -->
+        <p class="copyright">
+            © 2026 Kabir Shah. Hand-coded in HTML and CSS.
+        </p>
+
+    </footer>
+
+</body>
+</html>

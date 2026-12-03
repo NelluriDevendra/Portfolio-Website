@@ -243,9 +243,8 @@ body {
 }
 
 
-/* =========================
-   TABLET RESPONSIVE
-   ========================= */
+   /* TABLET RESPONSIVE */
+  
 
 @media screen and (max-width: 900px) {
 
@@ -292,9 +291,7 @@ body {
 }
 
 
-/* =========================
-   MOBILE RESPONSIVE
-   ========================= */
+   /* MOBILE RESPONSIVE */
 
 @media screen and (max-width: 500px) {
 
@@ -361,6 +358,7 @@ body {
     }
 
 }
+/* appling animation using key frames */
 
 @keyframes fallDown {
 

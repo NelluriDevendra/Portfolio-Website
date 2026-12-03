@@ -1,6 +1,5 @@
-/* =========================================
-   STYLE GUIDE COLOURS (one set for the whole site)
-========================================= */
+
+   /* STYLE GUIDE COLOURS (one set for the whole site) */
 :root {
     --paper: #F4F4F0;
     --white: #FFFFFF;
@@ -45,11 +44,7 @@ img {
     max-width: 100%;
 }
 
-/* =========================================
-   HEADER
-========================================= */
-
-/* only the site header sticks, not headers inside sections */
+/* HEADER/* only the site header sticks, not headers inside sections */
 body > header {
     position: sticky;
     top: 0;
@@ -133,9 +128,7 @@ body > header {
     display: none;
 }
 
-/* =========================================
-   HERO
-========================================= */
+/* HERO */
 .main-hero-section {
     display: flex;
     justify-content: space-between;
@@ -476,9 +469,7 @@ body > header {
 /* Dev section ended */
 
 
-/* =========================================
-   WORK SECTION
-========================================= */
+/* WORK SECTION */
 
 /* Main container */
 .container {
@@ -635,9 +626,7 @@ body > header {
 /* work section ended */
 
 
-/* =========================================
-   ABOUT SECTION
-========================================= */
+/* ABOUT SECTION */
 
 /* MAIN CONTAINER */
 .main-container {
@@ -790,9 +779,7 @@ body > header {
 /* about ended */
 
 
-/* =========================================
-   SERVICES SECTION
-========================================= */
+/*SERVICES SECTION*/
 
 /* MAIN SECTION */
 .services {
@@ -1097,9 +1084,7 @@ body > header {
 /* services ended */
 
 
-/* =========================================
-   PROCESS SECTION
-========================================= */
+/*PROCESS SECTION*/
 .process-wrapper {
     width: 100%;
     max-width: none;
@@ -1191,9 +1176,7 @@ body > header {
 }
 
 
-/* =========================================
-   FOOTER
-========================================= */
+/* FOOTER */
 .footer {
     width: 100%;
     background: var(--ink);
@@ -1296,18 +1279,14 @@ body > header {
 }
 
 
-/* =========================================
-   LARGE SCREENS
-========================================= */
+/*  LARGE SCREENS */
 @media (min-width: 1600px) {
     .process-section {
         padding: 72px;
     }
 }
 
-/* =========================================
-   LAPTOPS
-========================================= */
+/* LAPTOPS */
 @media (max-width: 1200px) {
     .process-section {
         padding: 48px 40px;
@@ -1326,9 +1305,7 @@ body > header {
     }
 }
 
-/* =========================================
-   TABLETS
-========================================= */
+/* TABLETS */
 @media (max-width: 900px) {
     /* Process */
     .process-wrapper {
@@ -1390,9 +1367,7 @@ body > header {
     }
 }
 
-/* =========================================
-   MOBILE DEVICES
-========================================= */
+/*  MOBILE DEVICES */
 @media (max-width: 600px) {
     body {
         font-size: 16px;
@@ -1477,9 +1452,7 @@ body > header {
     }
 }
 
-/* =========================================
-   EXTRA SMALL PHONES
-========================================= */
+/*  EXTRA SMALL PHONES */
 @media (max-width: 380px) {
     .process-section {
         padding: 28px 18px;
@@ -1494,10 +1467,7 @@ body > header {
         gap: 14px 20px;
     }
 }
-
-/* =========================================
-   REDUCED MOTION (for visitors who turn animations off)
-========================================= */
+/* REDUCED MOTION (for visitors who turn animations off)*/
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
@@ -1507,5 +1477,162 @@ body > header {
     *::after {
         animation: none !important;
         transition: none !important;
+    }
+}
+/* =========================================
+   SCROLL BUDDY (desktop and tablet only, CSS only)
+========================================= */
+.scroll-buddy {
+    --sb-size: 96px;
+    position: fixed;
+    left: 6%;
+    right: 6%;
+    bottom: 16px;
+    height: var(--sb-size);
+    z-index: 90;
+    pointer-events: none;
+}
+.sb-coder,
+.sb-done {
+    position: absolute;
+    bottom: 0;
+    width: var(--sb-size);
+    height: var(--sb-size);
+    filter:
+        drop-shadow(1.5px 0 0 #F4F4F0)
+        drop-shadow(-1.5px 0 0 #F4F4F0)
+        drop-shadow(0 1.5px 0 #F4F4F0)
+        drop-shadow(0 -1.5px 0 #F4F4F0);
+}
+.sb-coder {
+    left: 0;
+}
+.sb-done {
+    right: 0;
+    opacity: 0;
+    transform-origin: center bottom;
+}
+
+/* animations linked to page scroll */
+.sb-coder,
+.sb-done,
+.sb-wheel,
+.sb-conf {
+    animation-duration: auto;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-timeline: scroll(root);
+}
+.sb-coder {
+    animation-name: sbRide;
+}
+.sb-done {
+    animation-name: sbLaunch;
+}
+.sb-wheel {
+    animation-name: sbSpin;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+.sb-conf {
+    animation-name: sbBurst;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+/* rolls left to right, then fades out at the end */
+@keyframes sbRide {
+    0% {
+        left: 0;
+        opacity: 1;
+    }
+    94% {
+        left: calc(100% - var(--sb-size));
+        opacity: 1;
+    }
+    97%, 100% {
+        left: calc(100% - var(--sb-size));
+        opacity: 0;
+    }
+}
+/* site launched icon pops in */
+@keyframes sbLaunch {
+    0%, 96% {
+        opacity: 0;
+        transform: scale(0.4);
+    }
+    98.5% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+/* wheels turn while he rolls */
+@keyframes sbSpin {
+    0% {
+        transform: rotate(0turn);
+    }
+    94%, 100% {
+        transform: rotate(30turn);
+    }
+}
+/* shapes burst out around the icon */
+@keyframes sbBurst {
+    0%, 97% {
+        opacity: 0;
+        transform: translate(var(--dx), var(--dy)) scale(0);
+    }
+    100% {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* small looping animations (time-based) */
+.sb-bubble {
+    animation: sbBob 2.4s ease-in-out infinite;
+}
+.sb-typing {
+    animation: sbType 0.35s ease-in-out infinite;
+}
+@keyframes sbBob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+}
+@keyframes sbType {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-1.5px); }
+}
+
+/* tablet: smaller, same side padding as the hero */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .scroll-buddy {
+        --sb-size: 76px;
+        left: 30px;
+        right: 30px;
+    }
+}
+
+/* mobile: hidden */
+@media screen and (max-width: 600px) {
+    .scroll-buddy {
+        display: none;
+    }
+}
+
+/* older browsers without scroll animations: hidden */
+@supports not (animation-timeline: scroll()) {
+    .scroll-buddy {
+        display: none;
+    }
+}
+
+/* visitors who turn off animations: hidden */
+@media (prefers-reduced-motion: reduce) {
+    .scroll-buddy {
+        display: none;
     }
 }
